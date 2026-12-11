@@ -4,7 +4,7 @@ import { navLinks, services } from "@/lib/content";
 
 // Cached so the page can still be prerendered; revalidates with the default cache profile.
 async function CurrentYear() {
-  "use cache";
+  // "use cache";
   return new Date().getFullYear();
 }
 
